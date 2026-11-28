@@ -1,4 +1,4 @@
-<h1>Hi, I'm Tesfahun Kassahun! <a href="https://www.linkedin.com/in/tesfahun-kassahun-68431425a/">Full Stack Developer</a>></h1>
+<h1>Hi, I'm Tesfahun Kassahun! <a href="https://www.linkedin.com/in/tesfahun-kassahun-68431425a/">Full Stack Developer</a></h1>
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
